@@ -2,7 +2,8 @@
 import 'dart:developer';
 
 import 'package:dating_app/screens/chatscreen/chat_messages.dart';
-import 'package:dating_app/screens/chatscreen/vediocall/index.dart';
+import 'package:dating_app/screens/chatscreen/vediocall/video_call_page.dart';
+// import 'package:dating_app/screens/chatscreen/vediocall/index.dart';
 import 'package:dating_app/widgets/chatwidgets/new_message.dart';
 import 'package:flutter/material.dart';
 import 'package:dating_app/screens/chatscreen/chatviewmodel.dart';
@@ -34,7 +35,7 @@ class PersonalChatScreen extends StatelessWidget {
             IconButton(
               onPressed: () {
                 Navigator.push(context,
-                    MaterialPageRoute(builder: (context)=>  IndexPage()
+                    MaterialPageRoute(builder: (context)=>  VideoCallPage(otherUserId: otherUserId)
                 ),
                 );
               },
