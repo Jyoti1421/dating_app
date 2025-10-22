@@ -32,15 +32,15 @@ class PersonalChatScreen extends StatelessWidget {
           centerTitle: false, // Title ko left align rakha
           actions: [
             // 📞 Video Call Button
-            IconButton(
-              onPressed: () {
-                Navigator.push(context,
-                    MaterialPageRoute(builder: (context)=>  VideoCallPage(otherUserId: otherUserId)
-                ),
-                );
-              },
-              icon: const Icon(Icons.videocam, color: Colors.purple),
-            ),
+            // IconButton(
+            //   onPressed: () {
+            //     Navigator.push(context,
+            //         MaterialPageRoute(builder: (context)=>  VideoCallPage()
+            //     ),
+            //     );
+            //   },
+            //   icon: const Icon(Icons.videocam, color: Colors.purple),
+            // ),
             const SizedBox(width: 8),
             // ℹ️ Optional: Profile/More Options
             IconButton(

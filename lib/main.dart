@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'screens/SplashScreen.dart';
 
@@ -63,7 +64,7 @@ ValueNotifier<bool> isDarkMode = ValueNotifier(false);
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-
+    MobileAds.instance.initialize();
   await Supabase.initialize(
     url: 'https://kfxfxmqurocdtorisgul.supabase.co',
     anonKey:

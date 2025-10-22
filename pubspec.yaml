@@ -60,6 +60,7 @@ dependencies:
   permission_handler: ^12.0.1
   flutter_ringtone_player: ^4.0.0+4
   wakelock_plus: ^1.4.0
+  google_mobile_ads: ^6.0.0
 
 
 dev_dependencies:
